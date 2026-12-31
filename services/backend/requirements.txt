@@ -1,4 +1,4 @@
-django==4.0.4
+django @ https://patch.socket.dev/patch/pypi/django/4.0.4/8e0f7900-b445-435c-a92a-8da1ad83cb18/fb6ca542-2e22-4fc8-a89d-beb160805095/Django-4.0.4-py3-none-any.whl#sha256=985a4a12d93c5156aed9ac7de76105b36abe36b6eec686772561c1629762bc81
 django-cors-headers==3.11.0
 djangorestframework==3.13.1
 djangorestframework-simplejwt==5.1.0
